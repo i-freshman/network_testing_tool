@@ -1,0 +1,7 @@
+{
+  "api_url": "https://api.siliconflow.cn/v1/chat/completions",
+  "api_key": "sk-sbskufrlajrkrzwmwyyfxxsehtfapkjxieikuakyucfinbjm",
+  "model": "deepseek-ai/DeepSeek-V3.2",
+  "timeout": 240,
+  "use_tool_call": true
+}
